@@ -2,6 +2,14 @@
 
 Aplicação para organização e edição de documentos de **Regularização Fundiária Urbana (REURB)**, com interface React e uma integração programada com a API do Google Gemini.
 
+## Galeria do projeto
+
+Capturas do protótipo com dados de demonstração.
+
+![Painel de acompanhamento de processos](docs/images/painel.png)
+
+![Editor de documentos com comandos de IA](docs/images/editor.png)
+
 ## Problema e objetivo
 
 Apoiar o trabalho com documentos de REURB, reunindo telas de autenticação, painel, fluxos de edição e recursos de assistência por IA. É um projeto em desenvolvimento; a documentação não implica homologação jurídica ou implantação em produção.
