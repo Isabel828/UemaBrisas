@@ -12,11 +12,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 load_dotenv(os.path.join(BASE_DIR, '.env'), override=True)
 
-SECRET_KEY = 'django-insecure-(#dj^-ed*0&5dxr4jcs2!#c&$^cn4@kp*z(8bdq0q4@orqx*1('
+SECRET_KEY = os.getenv('DJANGO_SECRET_KEY', 'django-insecure-chave-apenas-para-desenvolvimento')
 
-DEBUG = True
+DEBUG = os.getenv('DJANGO_DEBUG', 'True') == 'True'
 
-ALLOWED_HOSTS = ['*']
+ALLOWED_HOSTS = os.getenv('DJANGO_ALLOWED_HOSTS', '*').split(',')
 
 INSTALLED_APPS = [
     'django.contrib.admin',
